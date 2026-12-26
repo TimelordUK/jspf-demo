@@ -53,11 +53,11 @@
     "typescript": "$typescript"
   },
   "devDependencies": {
-    "@stylistic/eslint-plugin": "^6.0.1",
-    "@types/lodash": "^4.17.27",
-    "@types/node": "^26.6.11",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^26.6.12",
     "@types/sax": "^1.2.7",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-love": "^158.0.0",
     "madge": "^8.0.0",
     "typescript": "^6.0.3"
