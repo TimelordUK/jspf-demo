@@ -46,7 +46,7 @@
   "license": "ISC",
   "dependencies": {
     "commander": "^15.1.0",
-    "jspurefix": "^5.12.1",
+    "jspurefix": "^5.12.2",
     "reflect-metadata": "^0.2.2"
   },
   "overrides": {
